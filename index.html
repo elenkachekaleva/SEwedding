@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Спартак и Елена — приглашение на свадьбу</title>
+<meta name="theme-color" content="#fffaeb">
+<style>
+@font-face{font-family:Architun;src:url(fonts/architun.woff) format("woff");font-display:swap}
+@font-face{font-family:Arco;src:url(fonts/arco.woff) format("woff");font-display:swap}
+:root{--r:#d4385e;--b:#165b7e;--c:#fffaeb;--co:#ff7762;--ye:#edaf00;--ol:#5f6824;--dk:#6b0000;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#efe3cc}
+body{margin:0;background:#fde0d6;color:var(--r);font:20px/1.3 Architun,Georgia,serif;-webkit-text-size-adjust:100%}
+.pg{max-width:480px;margin:0 auto;background:var(--c);overflow:hidden;position:relative;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+img{display:block;max-width:100%;height:auto}
+.dc{position:absolute;pointer-events:none;z-index:2}
+h1,h2,h3{font-family:Arco,Impact,sans-serif;font-weight:400;margin:0}
+h2{font-size:clamp(28px,8vw,38px);line-height:1.1;text-transform:uppercase;margin-bottom:20px}
+section{position:relative;text-align:center;padding:64px 24px 0}
+p{margin:0 auto 16px;max-width:340px}
+.bl{color:var(--b)}
+
+/* первый экран */
+.hero{position:relative;text-align:center;padding:22px 12px 0}
+.top{display:flex;justify-content:space-around;align-items:center;margin:0 auto 6px;max-width:440px}
+.top img{width:13%}
+.dc.sd{width:6.5%;z-index:1}
+.fall{animation:drop .9s cubic-bezier(.3,1.5,.5,1) both var(--dl,0s),sway 5s ease-in-out infinite calc(var(--dl,0s) + .9s)}
+@keyframes drop{from{opacity:0;transform:translateY(-70px) rotate(-25deg)}}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg) translateY(3px)}}
+.stage{position:relative;width:88%;margin:0 auto;padding-bottom:54%}
+.hh{position:relative;z-index:2;width:100%;transform-origin:50% 78%;animation:hold 4.8s ease-in-out infinite}
+.hh>img{width:100%}
+@keyframes hold{0%,100%{transform:rotate(-3deg) translateX(-6px)}50%{transform:rotate(3deg) translateX(6px)}}
+.hh h1{position:absolute;left:20%;right:20%;top:27%;color:var(--c);font-size:min(9.2vw,44px);line-height:1.05;display:flex;flex-direction:column;align-items:center}
+.hh h1 b{font:inherit;font-size:.55em;margin:.22em 0}
+.stage .cp{position:absolute;z-index:1;left:50%;top:22%;width:80%;transform:translateX(-50%);margin:0}
+.dates{display:grid;gap:12px;max-width:420px;margin:22px auto 0;position:relative;z-index:3}
+.dates div{border-radius:26px;padding:14px 10px 12px;border:3px solid var(--r)}
+.dates small{display:block;font-size:19px;letter-spacing:.06em;text-transform:uppercase}
+.dates b{display:block;font:400 clamp(36px,11.4vw,54px)/1.05 Arco,Impact,sans-serif}
+.dates span{display:block;font-size:21px}
+.dates .z{background:var(--r);color:var(--c)}.dates .z small{color:var(--c)}
+.dates .w{color:var(--r);background:#fff}.dates .w small{color:var(--b)}.dates .w span{color:var(--b)}
+
+/* заголовок */
+.mz{font-family:Architun,Georgia,serif;font-size:clamp(40px,12vw,56px);color:var(--r);text-transform:none;margin-bottom:10px}
+.dd{font-family:Architun,Georgia,serif;font-size:clamp(34px,10vw,46px);color:var(--b);line-height:1.05;margin:0 auto 14px;max-width:340px}
+/* дата */
+.cal{position:relative;width:86%;max-width:400px;margin:0 auto;aspect-ratio:760/924;background:url(img/cal.webp) center/100% 100% no-repeat;display:flex;flex-direction:column;justify-content:center;padding:15% 16% 9%}
+.cal h3{font-size:clamp(22px,6.4vw,28px);margin-bottom:10px;text-transform:uppercase}
+.wk,.dy{display:grid;grid-template-columns:repeat(7,1fr)}
+.wk span{color:var(--b);font-size:17px;padding-bottom:4px}
+.dy span{aspect-ratio:1;display:grid;place-items:center;font-size:clamp(16px,4.4vw,20px)}
+.dy .me{position:relative;z-index:1;color:var(--r)}
+.dy .me::before{content:"";position:absolute;inset:-26%;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 92'%3E%3Cpath d='M50 86C20 62 4 46 4 28 4 14 14 6 27 6 38 6 46 12 50 21 54 12 62 6 73 6 86 6 96 14 96 28 96 46 80 62 50 86Z' fill='none' stroke='%23d4385e' stroke-width='8' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;animation:pls 1.3s ease-in-out infinite}
+@keyframes pls{50%{transform:scale(1.22)}}
+.dy .zg{box-shadow:inset 0 0 0 3px var(--ye);border-radius:50%;color:var(--r)}
+.lg2{display:flex;gap:16px;justify-content:center;margin-top:14px;font-size:17px;color:var(--b)}.lg2 i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.zags{margin:26px auto 0;color:var(--b);font-size:23px}.zh{font:400 clamp(24px,7vw,32px)/1.1 Arco,sans-serif;color:var(--r);text-transform:uppercase;margin:8px auto 0}.zb{margin-top:14px}
+.cd{display:flex;gap:10px;justify-content:center;margin:22px auto 0;max-width:432px}
+.cd div{flex:1 1 0;min-width:0;padding:14px 0 10px;border:3px solid var(--b);border-radius:26px;color:var(--b)}
+.cd b{display:block;font:400 clamp(32px,10.4vw,48px)/1.05 Arco,sans-serif;color:var(--r)}.cd small{font-size:clamp(16px,4.4vw,21px)}
+
+/* место */
+.pl{position:relative;width:min(100%,440px);margin:0 auto}
+.pl .lg{display:block;width:100%;height:auto;margin-bottom:6px;overflow:visible}
+.lg .gl{opacity:.2;animation:gl 3.6s ease-in-out infinite var(--d)}.lg .bu{opacity:.55;animation:gl 3.6s ease-in-out infinite var(--d)}
+@keyframes gl{0%,60%,100%{opacity:.2}10%,30%{opacity:1}}
+.lg .bu{animation-name:gb}@keyframes gb{0%,60%,100%{opacity:.45}10%,30%{opacity:1}}
+.ring{position:relative}
+.hv{position:absolute;left:50%;top:50%;width:41%;transform:translate(-50%,-50%)}
+.hv>img{width:100%}
+.hv span{position:absolute;left:19%;right:19%;top:26%;color:var(--c);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;line-height:1.1}
+.hv b{font:400 clamp(13px,3.9vw,18px)/1.1 Arco,sans-serif}
+.bt.sm{margin:0;font-size:clamp(9px,2.6vw,12px);padding:7px 9px;background:var(--c);color:var(--r);line-height:1.1}
+.adr{margin:16px auto 0;color:var(--b);font-size:22px}
+.bt{position:relative;z-index:3;display:inline-block;margin-top:22px;background:var(--r);color:var(--c);font:400 18px Arco,sans-serif;text-decoration:none;padding:14px 30px;border-radius:99px;border:0;cursor:pointer}
+.bt:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.ch input:focus-visible+span{outline:3px solid var(--b);outline-offset:3px}
+
+/* тайминг */
+.tl{position:relative;max-width:400px;margin:0 auto}
+.tl::before{content:"";position:absolute;left:50%;top:20px;bottom:20px;border-left:4px dotted var(--b);transform:translateX(-2px)}
+.it{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;margin-bottom:30px}
+.it>*{background:var(--c);padding:8px 0}
+.it img{width:min(100%,150px);justify-self:center}
+.it:nth-child(even) img{order:2}
+.it b{display:block;font:400 clamp(28px,8vw,36px)/1 Arco,sans-serif}
+.it span{display:block;margin-top:6px;color:var(--b);font-size:21px;line-height:1.15}
+.js .it>*{opacity:0;transition:opacity .7s,transform .85s cubic-bezier(.2,.9,.3,1)}
+.js .it:nth-child(odd) img{transform:translateX(-90px)}.js .it:nth-child(odd)>div{transform:translateX(90px);transition-delay:.4s}
+.js .it:nth-child(even) img{transform:translateX(90px)}.js .it:nth-child(even)>div{transform:translateX(-90px);transition-delay:.4s}
+.js .it.in>*{opacity:1;transform:none}
+.js #tm h2{opacity:0;transform:translateX(-110px);transition:opacity .8s,transform .9s cubic-bezier(.2,.9,.3,1)}.js #tm h2.in{opacity:1;transform:none}
+.rider{position:absolute;left:50%;top:0;width:34px;margin-left:-17px;z-index:3;animation:pls 1.2s ease-in-out infinite;filter:drop-shadow(0 2px 3px rgba(107,0,0,.3))}
+
+/* детали */
+.cdx{container-type:inline-size;position:relative;width:min(100%,440px);margin:0 auto 4px;background-repeat:no-repeat;background-size:100% 100%}
+.cx{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4cqw;text-align:center;line-height:1.16}
+.cx p{margin:0}.cx small{display:block;font-size:.76em;margin-top:.45em;line-height:1.15}
+.cx .bt{margin:0;font-size:max(13px,3.7cqw);padding:.65em 1.4em}
+.sp{background-image:url(img/s-puzzle_c.webp);aspect-ratio:760/644;color:var(--dk)}.sp .cx{left:5%;right:25%;top:26%;bottom:26%;font-size:4.7cqw}
+.sf{background-image:url(img/s-flower_c.webp);aspect-ratio:694/644;color:#3f4a12;width:min(88%,390px)}.sf .cx{left:19%;right:14%;top:20%;bottom:21%;font-size:5.4cqw}
+.sk{background-image:url(img/film_c.webp);aspect-ratio:860/732;color:var(--r)}.sk .cx{left:9%;right:10%;top:10%;bottom:9%;font-size:4.7cqw}
+.sg{background-image:url(img/s-gift_c.webp);aspect-ratio:760/602;color:var(--dk)}.sg .cx{left:4%;right:4%;top:41%;bottom:6%;font-size:4.6cqw}
+.sf2{background-image:url(img/s-flower2_c.webp);aspect-ratio:694/644;color:var(--dk)}.sf2 .cx{left:19%;right:14%;top:20%;bottom:21%;font-size:4.6cqw}.sf2 .bt{background:var(--c);color:var(--r)}
+.js .cdx .cx>*{opacity:0;transition:opacity .8s,transform .9s cubic-bezier(.2,.9,.3,1)}
+.js .cdx:nth-of-type(odd) .cx p{transform:translateX(-90px)}.js .cdx:nth-of-type(even) .cx p{transform:translateX(90px)}
+.js .cdx .cx .bt{transform:translateY(40px);transition-delay:.35s}
+.js .cdx.in .cx>*{opacity:1;transform:none}
+/* дресс-код */
+.sw{display:flex;justify-content:center;gap:9px;margin:4px auto 20px;flex-wrap:wrap;max-width:330px}
+.sw i{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 3px #fff,0 0 0 1px rgba(107,0,0,.15)}
+.car{--lw:min(88vw,400px);position:relative;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px calc(min(100vw,480px)/2 - var(--lw)/2) 12px;margin:0 -24px;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.lk{flex:0 0 var(--lw);scroll-snap-align:center;margin:0;position:relative;padding:34px 0 0;display:flex;justify-content:center}
+.lk::before{content:"";position:absolute;left:6%;right:6%;top:46px;bottom:-8px;background:var(--bl,#fed3cd);border-radius:46% 54% 44% 56%/52% 42% 58% 48%;opacity:.85}
+.lk:nth-child(6n+2){--bl:#d4da98}.lk:nth-child(6n+3){--bl:#a9bdd4}.lk:nth-child(6n+4){--bl:#f9d9a8}.lk:nth-child(6n+5){--bl:#fdbfa9}.lk:nth-child(6n+6){--bl:#efbcb4}.lk img{position:relative;display:block;height:min(66vw,320px);width:auto;max-width:100%}
+.dts{display:flex;justify-content:center;gap:6px;margin-top:6px;flex-wrap:wrap;padding:0 24px}.dts button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:var(--b);opacity:.3;cursor:pointer}.dts button.on{opacity:1;background:var(--r)}
+.dcn{font-size:17px;color:var(--b);margin:10px auto 0}
+.fl{display:flex;justify-content:center;align-items:flex-end;gap:14px;margin-top:22px}
+.fl img{width:34%}
+/* контакты */
+.ct{width:100%;max-width:420px;margin:0 auto;aspect-ratio:860/732;background:url(img/film_c.webp) center/100% 100% no-repeat;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14% 14%;color:var(--r)}
+.ct h3{font-size:clamp(20px,5.6vw,25px);text-transform:uppercase}.ct .nm{font:400 clamp(26px,7.4vw,32px) Arco,sans-serif;margin:4px 0 10px;color:var(--b)}
+.ct a{color:var(--r);text-decoration:none;font-size:22px;border-bottom:2px solid var(--b)}.ct a+a{margin-top:8px}
+
+/* анкета */
+.rr{display:flex;justify-content:center;align-items:flex-end;gap:10px;margin-bottom:22px}
+.rr img{width:52%}
+form{max-width:380px;margin:30px auto 0;text-align:left;display:grid;gap:18px}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend,label.l{display:block;color:var(--b);font-size:21px;margin-bottom:8px;padding:0}
+input[type=text],select,textarea{width:100%;font:inherit;color:var(--r);background:#fff;border:2px solid var(--b);border-radius:16px;padding:12px 14px;appearance:none;-webkit-appearance:none}
+textarea{min-height:92px;resize:vertical}
+select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%23165b7e' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") right 16px center no-repeat}
+.chs{display:flex;flex-wrap:wrap;gap:8px}
+.ch{position:relative}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ch span{display:block;padding:9px 16px;border:2px solid var(--b);border-radius:99px;color:var(--b);font-size:19px;background:#fff}
+.ch input:checked+span{background:var(--r);border-color:var(--r);color:var(--c)}
+.opt[hidden]{display:none}.hp{position:absolute;left:-9999px}
+.st{min-height:26px;text-align:center;font-size:20px;margin:0}.st.er{color:#a3281a}
+form .bt{justify-self:center;margin-top:0}form .bt[disabled]{opacity:.6}
+
+/* финал */
+.end{padding-bottom:70px}.end .bq{width:56%;margin:0 auto 18px}
+.end .mt{color:var(--b);font-size:clamp(25px,7vw,30px);line-height:1.2;margin-top:26px}
+.end .an{width:40%;margin:34px auto 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.js .it>*,.js .cdx p,.js .cdx .bt{opacity:1!important;transform:none!important;transition:none!important}}
+
+.tr{background:var(--ye);border-radius:26px;padding:16px 16px 18px;color:var(--dk);text-align:center;position:relative}
+.tr .nt{font-size:34px;line-height:1;display:block}.tr .l{color:var(--dk);font-size:23px;margin:2px 0 4px}.tr p{font-size:18px;margin:0 auto 10px}.tr input{border-color:var(--dk)}
+.hs input{margin-top:0}
+.tick{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(480px,100%);height:calc(36px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:var(--r);color:var(--c);overflow:hidden;z-index:50;display:flex;align-items:center}
+.tk{display:flex;white-space:nowrap;animation:mq 26s linear infinite;font:400 16px Arco,sans-serif;width:max-content}
+.tk .g{display:flex}.tk span{padding-right:26px}.tk span::after{content:"\2665";margin-left:26px;color:var(--ye)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pg{padding-bottom:calc(36px + env(safe-area-inset-bottom,0px))}
+.mu{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:max(12px,calc(50% - 228px));z-index:60;width:46px;height:46px;border-radius:50%;border:0;background:var(--r);color:var(--c);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(107,0,0,.3);animation:pls 2s ease-in-out infinite}
+.mu.on{animation:none;background:var(--b)}.mu[hidden]{display:none}.mu:focus-visible{outline:3px solid var(--ye);outline-offset:3px}
+@keyframes pls{50%{transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.tk{animation:none}.mu{animation:none}.car{scroll-behavior:auto}}
+
+/* экран загрузки */
+.ld{position:fixed;inset:0;z-index:100;background:var(--c);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .8s,visibility .8s}
+.ld.out{opacity:0;visibility:hidden}
+.ldb{width:min(86vw,360px)}
+.ldi{width:34%;margin:0 auto 14px;transform-origin:50% 60%;animation:ldw 1.6s ease-in-out infinite}
+.ldt{font-family:Architun,Georgia,serif;font-size:clamp(30px,9vw,42px);line-height:1.1;color:var(--r);margin:0}
+.ldp{font:400 clamp(44px,14vw,64px)/1 Arco,sans-serif;color:var(--b);margin:16px 0 10px}
+.ldbar{height:8px;border-radius:8px;background:rgba(212,56,94,.18);overflow:hidden}.ldbar i{display:block;height:100%;width:0;background:var(--r);border-radius:8px}
+@keyframes ldw{0%,100%{transform:rotate(-9deg) scale(1)}50%{transform:rotate(9deg) scale(1.1)}}
+html.ldon,html.ldon body{overflow:hidden}
+html:not(.go) .hero *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.ldi{animation:none}}
+
+.drk{gap:6px}.drk .ch span{padding:6px 12px;font-size:16px;line-height:1.15}
+.bts{display:flex;gap:2.4cqw;justify-content:center;flex-wrap:wrap}
+.cx .bt.b2{display:inline-flex;align-items:center;gap:.45em;padding:.55em 1em .55em .7em;font-size:max(12px,3.3cqw)}
+.ct .nt2{display:block;font-size:14px;line-height:1.2;margin:-4px 0 10px;color:var(--b);text-align:center}
+
+.car{gap:0;padding:6px 0 12px}
+.lk{flex:0 0 100%}
+.lk img{height:auto;width:auto;max-width:94%;max-height:min(66vw,320px)}
+.st{max-width:none;width:100%;margin:0;text-align:center}
+</style></head><body>
+<noscript><style>.ld{display:none!important}</style></noscript>
+<div class="ld" id="ld" role="status" aria-live="polite"><div class="ldb">
+ <img class="ldi" src="img/d-bow.webp" alt="" width="138" height="97">
+ <p class="ldt">Невеста поправляет фату…</p>
+ <div class="ldp"><span id="ldn">0</span>%</div>
+ <div class="ldbar" aria-hidden="true"><i id="ldf"></i></div>
+</div></div>
+<script>
+/* ===== ЭКРАН ЗАГРУЗКИ: MIN — минимальное время показа (мс), MAX — через сколько показ завершится в любом случае ===== */
+(function(){var MIN=2800,MAX=9000,d=document,ov=d.getElementById("ld"),ln=d.getElementById("ldn"),lf=d.getElementById("ldf"),t0=Date.now(),total=1,done=0,shown=0,over=false;
+d.documentElement.classList.add("ldon");
+function inc(){done++}
+d.addEventListener("DOMContentLoaded",function(){
+ var im=[].filter.call(d.images,function(i){return i.loading!=="lazy"&&!ov.contains(i)});total=im.length+1;
+ im.forEach(function(i){if(i.complete)done++;else{i.addEventListener("load",inc);i.addEventListener("error",inc)}});
+ (d.fonts&&d.fonts.ready?d.fonts.ready:Promise.resolve()).then(inc,inc)});
+function finish(){if(over)return;over=true;ln.textContent="100";lf.style.width="100%";
+ setTimeout(function(){ov.classList.add("out");d.documentElement.classList.remove("ldon");d.documentElement.classList.add("go");setTimeout(function(){ov.remove()},900)},400)}
+function tick(){var el=Date.now()-t0,goal=Math.min(100*Math.min(1,done/total),100*Math.min(1,el/MIN));if(el>MAX)goal=100;
+ if(goal>shown)shown=Math.min(goal,shown+Math.max(.4,(goal-shown)*.12));
+ ln.textContent=Math.floor(shown);lf.style.width=shown+"%";
+ if(shown>=99.5)finish();else requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})();
+</script>
+<div class="pg">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="h" d="M50 86C20 62 4 46 4 28 4 14 14 6 27 6 38 6 46 12 50 21 54 12 62 6 73 6 86 6 96 14 96 28 96 46 80 62 50 86Z"/></defs></svg>
+<button class="mu" id="mu" type="button" aria-label="Включить музыку" aria-pressed="false">&#9835;</button>
+<audio id="au" src="music.mp3" loop preload="auto"></audio>
+
+<header class="hero">
+ <div class="top"><img class="fall" src="img/d-bow.webp" alt="" style="--dl:0.2s"><img class="fall" src="img/d-stars-o.webp" alt="" style="--dl:0.5s"><img class="fall" src="img/d-rays.webp" alt="" style="--dl:0.8s"></div>
+ <img class="dc sd fall" src="img/d-star-r.webp" alt="" style="left:1%;top:24%;--dl:0.9s"><img class="dc sd fall" src="img/d-stars-b.webp" alt="" style="right:1%;top:30%;--dl:1.1s"><img class="dc sd fall" src="img/d-ast.webp" alt="" style="left:1%;top:48%;--dl:1.2s"><img class="dc sd fall" src="img/d-stars-o.webp" alt="" style="right:1%;top:54%;--dl:1.4s"><img class="dc sd fall" src="img/d-stars-b.webp" alt="" style="left:1%;top:70%;--dl:1.5s"><img class="dc sd fall" src="img/d-star-r.webp" alt="" style="right:1%;top:76%;--dl:1.6s">
+ <div class="stage"><img class="cp" src="img/couple.webp" alt="Жених и невеста за сердцем" width="520" height="742"><div class="hh"><img src="img/heart.webp" alt="" width="900" height="832"><h1><span>Спартак</span><b>+</b><span>Елена</span></h1></div></div>
+ <div class="dates"><div class="z"><small>ЗАГС</small><b>16.07.2027</b><span>в 21:40</span></div><div class="w"><small>Свадебный банкет</small><b>18.07.2027</b><span>сбор гостей и фуршет в 15:00</span></div></div>
+</header>
+
+<section id="hi">
+ <img class="dc fall" src="img/d-star-r.webp" alt="" style="top:10px;left:10%;width:8%;--dl:.2s">
+ <img class="dc fall" src="img/d-stars-b.webp" alt="" style="top:10px;right:10%;width:9%;--dl:.4s">
+ <h2 class="mz">Мы женимся!</h2>
+ <h3 class="dd">Дорогие друзья и родные!</h3>
+ <p>Скоро наступит самый важный день в нашей жизни — мы станем семьёй!</p>
+</section>
+
+<section id="date">
+ <div class="cal" role="img" aria-label="Июль 2027: 16 июля ЗАГС, 18 июля свадьба"><h3>Июль 2027</h3>
+  <div class="wk" aria-hidden="true"><span>пн</span><span>вт</span><span>ср</span><span>чт</span><span>пт</span><span>сб</span><span>вс</span></div>
+  <div class="dy" id="dy" aria-hidden="true"></div></div>
+ <div class="lg2" aria-hidden="true"><span><i style="box-shadow:inset 0 0 0 3px var(--ye)"></i>16 — ЗАГС</span><span><svg viewBox="0 0 100 92" width="19" height="17" aria-hidden="true" style="margin-right:6px;vertical-align:-3px"><path d="M50 86C20 62 4 46 4 28 4 14 14 6 27 6 38 6 46 12 50 21 54 12 62 6 73 6 86 6 96 14 96 28 96 46 80 62 50 86Z" fill="none" stroke="#d4385e" stroke-width="12" stroke-linejoin="round"/></svg>18 — свадьба</span></div>
+ <p class="zags">ЗАГС — 16 июля 2027, в 21:40</p>
+ <h3 class="zh">Дворец бракосочетания №1</h3>
+ <a class="bt zb" href="https://yandex.ru/maps/?text=%D0%94%D0%B2%D0%BE%D1%80%D0%B5%D1%86%20%D0%B1%D1%80%D0%B0%D0%BA%D0%BE%D1%81%D0%BE%D1%87%D0%B5%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%E2%84%961%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3" target="_blank" rel="noopener">Построить маршрут</a>
+ <div class="cd" id="cd" aria-live="off"><div><b>0</b><small>дней</small></div><div><b>0</b><small>часов</small></div><div><b>0</b><small>минут</small></div><div><b>0</b><small>секунд</small></div></div>
+</section>
+
+<section>
+ <h2>Место встречи</h2>
+ <div class="pl"><svg class="lg" viewBox="0 0 860 120" role="img" aria-label="Гирлянда"><path d="M0 14C120 100 300 100 430 38 560 100 740 100 860 14" fill="none" stroke="#435a87" stroke-width="3"/><g transform="translate(54 45)" style="--d:0.0s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#f7ad56"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#f7ad56"/></g><g transform="translate(157 76)" style="--d:0.4s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#ec707f"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#ec707f"/></g><g transform="translate(266 81)" style="--d:0.8s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#ffc400"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#ffc400"/></g><g transform="translate(373 60)" style="--d:1.2s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#85b2d0"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#85b2d0"/></g><g transform="translate(430 38)" style="--d:1.6s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#ff7762"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#ff7762"/></g><g transform="translate(487 60)" style="--d:2.0s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#f7ad56"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#f7ad56"/></g><g transform="translate(594 81)" style="--d:2.4s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#ec707f"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#ec707f"/></g><g transform="translate(703 76)" style="--d:2.8s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#ffc400"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#ffc400"/></g><g transform="translate(806 45)" style="--d:3.2s"><path d="M-5 -2h10l-1.500 9h-7z" fill="#435a87"/><ellipse class="gl" cy="26" rx="21" ry="24" fill="#85b2d0"/><ellipse class="bu" cy="18" rx="8" ry="12" fill="#85b2d0"/></g></svg><div class="ring"><img src="img/people.webp" alt="" width="860" height="816"><div class="hv"><img src="img/sub-heart.webp" alt="" width="760" height="861"><span><b>«Лофт на крыше»</b><a class="bt sm" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%BD%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%9E%D0%B1%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0%2C%20199-201%D0%95" target="_blank" rel="noopener">Построить маршрут</a></span></div></div></div>
+ <p class="adr">Санкт-Петербург, набережная Обводного канала, 199-201Е</p>
+</section>
+
+<section id="tm">
+ <h2>Тайминг</h2>
+ <div class="tl"><img class="rider" src="img/lheart.webp" alt="" aria-hidden="true">
+  <div class="it"><img src="img/t1.webp" alt=""><div><b>15:00</b><span>Сбор гостей и фуршет</span></div></div>
+  <div class="it"><img src="img/t2.webp" alt=""><div><b>16:00</b><span>Выездная церемония</span></div></div>
+  <div class="it"><img src="img/t3.webp" alt=""><div><b>17:00</b><span>Банкет</span></div></div>
+  <div class="it"><img src="img/t4.webp" alt=""><div><b>20:00</b><span>Торт</span></div></div>
+  <div class="it"><img src="img/t5.webp" alt=""><div><b>22:00</b><span>Завершение вечера</span></div></div>
+ </div>
+</section>
+
+<section>
+ <img class="dc fall" src="img/d-heart.webp" alt="" style="top:12px;left:9%;width:8%;--dl:.2s">
+ <h2>Детали</h2>
+ <div class="cdx sp"><div class="cx"><p>Ваши улыбки и смех подарят нам незабываемое счастье в этот день, а пожелания в конвертах помогут осуществить наши мечты!</p></div></div>
+ <div class="cdx sf"><div class="cx"><p>Пожалуйста, не дарите нам цветы, так как мы не успеем насладиться их красотой до отъезда.</p></div></div>
+ <div class="cdx sg"><div class="cx"><p>Парковка на территории БЦ платная, если планируете ей воспользоваться, заранее напишите номер автомобиля, чтобы мы внесли его в список на поздний выезд с территории.<small>Номер можно указать в анкете ниже.</small></p></div></div>
+ <div class="cdx sf2"><div class="cx"><p>Мы создали группы нашего праздника в Telegram и ВКонтакте: там можно узнать дополнительную информацию и поделиться фотографиями и видео в день свадьбы и после.</p><div class="bts"><a class="bt b2" id="tg" href="https://t.me/+CYmURr3EThY4ZTdi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="1.3em" height="1.3em" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#27a7e7"/><path fill="#fff" d="M17.9 7.2 5.4 12c-.8.3-.8.8-.1 1l3.1 1 1.2 3.6c.1.4.3.5.6.2l1.7-1.4 3.2 2.4c.6.3 1 .1 1.100-.6l1.800-8.500c.2-.9-.3-1.200-1.100-.8zM9.400 13.700l6.900-4.300c.3-.2.600 0 .4.200l-5.600 5.100-.2 2.400z"/></svg>Telegram</a><a class="bt b2" id="vk" href="https://vk.me/join/rBato4vGigc/2N_KD2nlEA_XIo5l1mvuN7M=" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="1.3em" height="1.3em" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#07f"/><text x="12" y="16.200" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="11" fill="#fff">VK</text></svg>ВКонтакте</a></div></div></div>
+</section>
+
+<section>
+ <img class="dc fall" src="img/d-crown.webp" alt="" style="top:10px;right:9%;width:9%;--dl:.2s">
+ <h2>Дресс-код</h2>
+ <p>Для нас главное — ваше присутствие! Но мы будем рады, если в своих нарядах вы поддержите цветовую гамму нашей свадьбы.</p>
+ <div class="sw" aria-label="Цвета дресс-кода"><i style="background:#d4385e"></i><i style="background:#ec707f"></i><i style="background:#ff7762"></i><i style="background:#fdbfa9"></i><i style="background:#f7ad56"></i><i style="background:#edaf00"></i><i style="background:#d4da98"></i><i style="background:#5f6824"></i><i style="background:#5f4837"></i><i style="background:#886b58"></i><i style="background:#ded1b8"></i><i style="background:#e8d8cc"></i></div>
+ <div class="car" id="car" tabindex="0" aria-label="Примеры образов"><figure class="lk"><img src="img/outfit1.webp" alt="Примеры образов 1" loading="lazy" decoding="async"></figure><figure class="lk"><img src="img/outfit2.webp" alt="Примеры образов 2" loading="lazy" decoding="async"></figure><figure class="lk"><img src="img/outfit3.webp" alt="Примеры образов 3" loading="lazy" decoding="async"></figure><figure class="lk"><img src="img/outfit4.webp" alt="Примеры образов 4" loading="lazy" decoding="async"></figure><figure class="lk"><img src="img/outfit5.webp" alt="Примеры образов 5" loading="lazy" decoding="async"></figure><figure class="lk"><img src="img/outfit6.webp" alt="Примеры образов 6" loading="lazy" decoding="async"></figure><figure class="lk"><img src="img/outfit7.webp" alt="Примеры образов 7" loading="lazy" decoding="async"></figure></div>
+ <div class="dts" id="dts" aria-hidden="true"></div>
+ <p class="dcn">Образы — для вдохновения, не обязательное правило.</p>
+</section>
+
+<section>
+ <div class="ct"><h3>Организатор</h3><div class="nm">Екатерина</div><small class="nt2">по всем вопросам и предложениям к ней</small>
+  <a href="tel:+79636712179">+7 963 671 21 79</a><a href="https://t.me/keytevent" target="_blank" rel="noopener">Telegram</a></div>
+</section>
+
+<section id="rsvp">
+ <div class="rr"><img src="img/r2.webp" alt=""></div>
+ <h2>Анкета</h2>
+ <p>Чтобы подготовиться к торжеству и сделать вечер комфортным для всех, просим заполнить небольшую анкету.</p>
+ <form id="f" novalidate>
+  <div><label class="l" for="nm">Имя и фамилия</label><input type="text" id="nm" name="name" autocomplete="name" required></div>
+  <fieldset><legend>Сможете ли вы прийти?</legend><div class="chs">
+   <label class="ch"><input type="radio" name="attend" value="Придёт" required><span>Приду</span></label>
+   <label class="ch"><input type="radio" name="attend" value="Не сможет"><span>Не смогу</span></label></div></fieldset>
+  <fieldset class="opt" hidden><legend>Где вы будете?</legend><div class="chs"><label class="ch"><input type="radio" name="place" value="Только в ЗАГСе"><span>Только в ЗАГСе</span></label><label class="ch"><input type="radio" name="place" value="Только на банкете"><span>Только на банкете</span></label><label class="ch"><input type="radio" name="place" value="И в ЗАГСе, и на банкете"><span>И в ЗАГСе, и на банкете</span></label></div></fieldset>
+  <div class="opt" hidden><label class="l" for="gs">Сколько вас будет?</label><select id="gs" name="guests"><option>1 человек</option><option>2 человека</option></select></div>
+  <div class="opt" hidden><label class="l" for="pt">Имя спутника или спутницы</label><input type="text" id="pt" name="partner"></div>
+  <div class="opt" hidden><label class="l" for="car2">Номер автомобиля, если нужна парковка</label><input type="text" id="car2" name="car" autocomplete="off"></div>
+  <fieldset class="opt" hidden><legend>Что будете пить?</legend><div class="chs drk"><label class="ch"><input type="checkbox" name="drinks" value="Белое сухое вино"><span>Белое сухое вино</span></label><label class="ch"><input type="checkbox" name="drinks" value="Белое полусухое вино"><span>Белое полусухое вино</span></label><label class="ch"><input type="checkbox" name="drinks" value="Белое полусладкое вино"><span>Белое полусладкое вино</span></label><label class="ch"><input type="checkbox" name="drinks" value="Красное сухое вино"><span>Красное сухое вино</span></label><label class="ch"><input type="checkbox" name="drinks" value="Красное полусладкое вино"><span>Красное полусладкое вино</span></label><label class="ch"><input type="checkbox" name="drinks" value="Шампанское"><span>Шампанское</span></label><label class="ch"><input type="checkbox" name="drinks" value="Игристое сухое (просекко)"><span>Игристое сухое (просекко)</span></label><label class="ch"><input type="checkbox" name="drinks" value="Крепкий алкоголь"><span>Крепкий алкоголь</span></label><label class="ch"><input type="checkbox" name="drinks" value="Не буду пить алкоголь"><span>Не буду пить алкоголь</span></label><label class="ch"><input type="checkbox" name="drinks" value="Другое напишу в комментарии"><span>Другое напишу в комментарии</span></label></div></fieldset>
+  <div class="opt" hidden><label class="l" for="fd">Аллергии и пожелания по меню</label><input type="text" id="fd" name="food"></div>
+  <fieldset class="opt" hidden><legend>Нужна ли вам помощь в подборе жилья?</legend><div class="chs">
+   <label class="ch"><input type="radio" name="housing" value="Да"><span>Да</span></label>
+   <label class="ch"><input type="radio" name="housing" value="Нет"><span>Нет</span></label></div></fieldset>
+  <div class="hs" id="hs" hidden><label class="l" for="hn">Расскажите, что нужно</label><input type="text" id="hn" name="housingNote" placeholder="Даты, сколько человек, пожелания"></div>
+  <div class="tr opt" hidden><span class="nt" aria-hidden="true">&#9835;</span><label class="l" for="tk">Ваш трек для нашего вечера</label><p>Напишите песню, которую вам хотелось бы услышать на нашем торжестве.</p><input type="text" id="tk" name="track" placeholder="Исполнитель — название"></div>
+  <div><label class="l" for="nt">Комментарий или пожелание для нас</label><textarea id="nt" name="note"></textarea></div>
+  <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="bt" type="submit" id="sb">Отправить анкету</button>
+  <p class="st" id="st" role="status"></p>
+ </form>
+</section>
+
+<section class="end">
+ <img class="bq" src="img/bouquet.webp" alt="">
+ <h2>До встречи</h2>
+ <p>Кажется, всё рассказали. Осталось дождаться июля, встретиться, обняться и провести этот день вместе.</p>
+ <img class="an" src="img/angel.webp" alt="">
+</section>
+</div>
+<div class="tick" aria-hidden="true"><div class="tk"><div class="g"><span>Я выбираю тебя сегодня. Завтра. Всегда.</span><span>Я выбираю тебя сегодня. Завтра. Всегда.</span><span>Я выбираю тебя сегодня. Завтра. Всегда.</span><span>Я выбираю тебя сегодня. Завтра. Всегда.</span></div><div class="g"><span>Я выбираю тебя сегодня. Завтра. Всегда.</span><span>Я выбираю тебя сегодня. Завтра. Всегда.</span><span>Я выбираю тебя сегодня. Завтра. Всегда.</span><span>Я выбираю тебя сегодня. Завтра. Всегда.</span></div></div></div>
+<script>
+/* ===== НАСТРОЙКИ (меняйте здесь) ===== */
+var SHEET_URL="https://script.google.com/macros/s/AKfycbwxAYa32VN3LTSwhtKOev0mTrMHUhA8CUwysw9IIuJMLtPHwLgKrudmEyeVMMIrRGaN/exec"; /* адрес вашего Google-скрипта */
+var WEDDING="2027-07-18T16:00:00+03:00"; /* до этого момента идёт счётчик (выездная церемония) */
+var TG_GROUP="https://t.me/+CYmURr3EThY4ZTdi"; /* ссылка на Telegram-группу праздника */
+var VK_GROUP="https://vk.me/join/rBato4vGigc/2N_KD2nlEA_XIo5l1mvuN7M="; /* ссылка на группу ВКонтакте */
+var MUSIC_AUTOSTART=true; /* музыка включится при первом касании экрана; false — только по кнопке */
+/* ===================================== */
+document.getElementById("tg").href=TG_GROUP;document.getElementById("vk").href=VK_GROUP;
+(function(){
+ var dy=document.getElementById("dy"),h="";for(var i=0;i<3;i++)h+="<span></span>";
+ for(var d=1;d<=31;d++)h+="<span"+(d==18?' class="me"':d==16?' class="zg"':"")+">"+d+"</span>";dy.innerHTML=h;
+ var box=document.querySelectorAll("#cd b"),t=new Date(WEDDING);
+ function tick(){var s=Math.max(0,Math.floor((t-new Date())/1e3)),v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];v.forEach(function(x,i){box[i].textContent=x})}
+ tick();setInterval(tick,1000);
+ /* музыка */
+ var au=document.getElementById("au"),mu=document.getElementById("mu"),off=false;
+ function ui(on){mu.classList.toggle("on",on);mu.setAttribute("aria-pressed",on);mu.setAttribute("aria-label",on?"Выключить музыку":"Включить музыку")}
+ au.volume=.6;au.addEventListener("error",function(){mu.hidden=true});
+ mu.addEventListener("click",function(e){e.stopPropagation();if(au.paused){off=false;au.play().then(function(){ui(true)}).catch(function(){})}else{off=true;au.pause();ui(false)}});
+ if(MUSIC_AUTOSTART)document.addEventListener("pointerdown",function(e){if(off||!au.paused||mu.contains(e.target))return;au.play().then(function(){ui(true)}).catch(function(){})},{once:true});
+ document.addEventListener("visibilitychange",function(){if(document.hidden){if(!au.paused){au.pause();au.dataset.r=1}}else if(au.dataset.r){au.dataset.r="";au.play().catch(function(){})}});
+ /* карусель образов */
+ var car=document.getElementById("car"),sl=car.children,dts=document.getElementById("dts"),cur=0,hold=0;
+ for(var k=0;k<sl.length;k++){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Образ "+(k+1));(function(n){b.onclick=function(){go(n);hold=Date.now()+8000}})(k);dts.appendChild(b)}
+ function mark(n){cur=n;[].forEach.call(dts.children,function(x,i){x.classList.toggle("on",i==n)})}
+ function go(n){var s=sl[n];car.scrollTo({left:s.offsetLeft-(car.clientWidth-s.clientWidth)/2,behavior:"smooth"});mark(n)}
+ car.addEventListener("scroll",function(){var c=car.scrollLeft+car.clientWidth/2,best=0,bd=1e9;for(var i=0;i<sl.length;i++){var d=Math.abs(sl[i].offsetLeft+sl[i].clientWidth/2-c);if(d<bd){bd=d;best=i}}mark(best)},{passive:true});
+ ["touchstart","pointerdown","wheel"].forEach(function(ev){car.addEventListener(ev,function(){hold=Date.now()+8000},{passive:true})});
+ mark(0);
+ var tl=document.querySelector(".tl"),rd=document.querySelector(".rider");
+ function mv(){var q=tl.getBoundingClientRect(),p=(innerHeight*.55-q.top)/q.height;p=Math.max(0,Math.min(1,p));rd.style.top=p*(q.height-34)+"px"}
+ addEventListener("scroll",mv,{passive:true});addEventListener("resize",mv);mv();
+ function fit(){document.querySelectorAll(".cx").forEach(function(x){x.style.fontSize="";var fs=parseFloat(getComputedStyle(x).fontSize);while(x.scrollHeight>x.clientHeight+1&&fs>12){fs-=.5;x.style.fontSize=fs+"px"}})}
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener("load",fit);addEventListener("resize",fit);fit();
+ var io=null;try{io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.3});document.querySelectorAll(".it,.cdx,#tm h2").forEach(function(n){io.observe(n)})}catch(e){document.querySelectorAll(".it,.cdx,#tm h2").forEach(function(n){n.classList.add("in")})}
+ if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(function(){if(Date.now()<hold||document.hidden)return;go((cur+1)%sl.length)},3200);
+ /* анкета */
+ var f=document.getElementById("f"),st=document.getElementById("st"),sb=document.getElementById("sb"),opt=f.querySelectorAll(".opt"),hs=document.getElementById("hs");
+ f.addEventListener("change",function(e){
+  if(e.target.name==="attend"){var no=e.target.value==="Не сможет";opt.forEach(function(o){o.hidden=no});if(no)hs.hidden=true}
+  if(e.target.name==="drinks"&&e.target.checked){var no0="Не буду пить алкоголь";[].forEach.call(f.querySelectorAll("input[name=drinks]"),function(c){if(c!==e.target&&((e.target.value===no0)||c.value===no0))c.checked=false})}
+  if(e.target.name==="housing")hs.hidden=e.target.value!=="Да"});
+ f.addEventListener("submit",function(e){e.preventDefault();st.className="st";
+  var fd=new FormData(f);if(fd.get("site"))return;
+  if(!fd.get("name").trim()||!fd.get("attend")){st.className="st er";st.textContent="Укажите имя и ответьте, сможете ли прийти.";return}
+  if(fd.get("attend")==="Придёт"&&!fd.get("place")){st.className="st er";st.textContent="Выберите, где вы будете: в ЗАГСе, на банкете или и там и там.";return}
+  var yes=fd.get("attend")==="Придёт",p=new URLSearchParams(),g=function(n){return(fd.get(n)||"").trim()};
+  p.set("name",g("name"));p.set("attend",fd.get("attend"));
+  p.set("place",yes?(fd.get("place")||""):"");p.set("guests",yes?fd.get("guests"):"");p.set("partner",yes?g("partner"):"");p.set("car",yes?g("car"):"");
+  p.set("drinks",yes?fd.getAll("drinks").join(", "):"");p.set("food",yes?g("food"):"");
+  p.set("housing",yes?(fd.get("housing")||""):"");p.set("housingNote",yes&&fd.get("housing")==="Да"?g("housingNote"):"");
+  p.set("track",yes?g("track"):"");p.set("note",g("note"));
+  if(!SHEET_URL){st.className="st er";st.textContent="Анкета ещё не подключена к таблице.";return}
+  sb.disabled=true;st.textContent="Отправляем…";
+  fetch(SHEET_URL,{method:"POST",mode:"no-cors",body:p}).then(function(){f.reset();opt.forEach(function(o){o.hidden=true});hs.hidden=true;sb.disabled=false;st.textContent="Спасибо! Мы получили ваш ответ."})
+  .catch(function(){sb.disabled=false;st.className="st er";st.textContent="Не получилось отправить. Попробуйте ещё раз или напишите организатору."});
+ });
+})();
+</script></body></html>
